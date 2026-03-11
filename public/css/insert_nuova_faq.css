@@ -1,0 +1,72 @@
+.container-nuova-faq{
+    padding: 40px;
+    width: 600px;
+    border: 2px solid rgba(255, 255, 255, .2);
+    border-radius: 40px;
+    backdrop-filter: blur(20px);
+    box-shadow: 0 0 20px rgba(0, 0, 0, .2);
+    margin: auto;
+    color: #fff;
+}
+
+.container-nuova-faq h1{
+    text-align: center;
+}
+
+.primo-campo, .secondo-campo{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.errors{
+    color: rgb(255, 25, 25);
+    font-weight: 500;
+    padding: 4px;
+    margin-left: 15px;
+}
+
+.primo-campo input{
+    width: 90%;
+    color: #e3e3e3;
+    padding: 10px;
+    margin-top: 5px;
+    border: 2px solid rgba(255, 255, 255, .2);
+    border-radius: 20px;
+    background: transparent;
+}
+
+.secondo-campo textarea{
+    width: 90%;
+    height: 100px;
+    color: #e3e3e3;
+    padding: 10px;
+    margin-top: 5px;
+    border: 2px solid rgba(255, 255, 255, .2);
+    border-radius: 20px;
+    background: transparent;
+    resize: none;
+}
+
+.button-container{
+    text-align: center;
+}
+
+.button-container button{
+    margin-top: 20px;
+    padding: 10px 15px;
+    background-color: #fff;
+    color: #333;
+    border: 2px solid rgba(255, 255, 255, .2);
+    border-radius: 20px;
+    cursor: pointer;
+    transition: 0.5s;
+    font-size: 14px;
+    font-family: 'Montserrat';
+    font-weight: 600;
+}
+
+.button-container button:hover{
+    background: #5a90ab;
+}

@@ -1,0 +1,44 @@
+.container-supporto{
+    padding: 40px;
+}
+
+.container-faq-singola {
+    width: 500px;
+    padding: 40px;
+    background: transparent;
+    backdrop-filter: blur(20px);
+    box-shadow: 0 0 20px rgba(0, 0, 0, .2);
+    border: 2px solid rgba(255, 255, 255, .2);
+    border-radius: 40px;
+    justify-content: center; 
+    align-items: center; 
+    color: #cecece;
+    margin: 0 auto; 
+    word-wrap: break-word;
+    max-width: 500px;
+}
+
+.bottoni{
+    padding-top: 20px;
+    display: flex;
+    gap: 100px;
+    justify-content: center;
+}
+
+.bottoni button{
+    margin-top: 20px;
+    padding: 10px 15px;
+    background-color: #fff;
+    color: #333;
+    border: 2px solid rgba(255, 255, 255, .2);
+    border-radius: 20px;
+    cursor: pointer;
+    transition: 0.5s;
+    font-size: 14px;
+    font-family: 'Montserrat';
+    font-weight: 600;
+}
+
+.bottoni button:hover{
+    background: #5a90ab;
+}

@@ -1,0 +1,82 @@
+.container-clinico {
+    padding: 40px;
+    color: #dbdbdb;
+    padding-top: 20px;
+}
+
+.benvenuto {
+    padding: 40px;
+    padding-top: 0;
+    text-align: center;
+}
+
+.container-clinico ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 80px;
+    padding-left: 0;
+}
+
+.container-clinico .button-container {
+    text-align: center;
+    position: relative;
+}
+
+.container-clinico a{
+    text-decoration: none;
+}
+
+.container-clinico button {
+    width: 260px;
+    height: 260px;
+    border-radius: 40px;
+    border: 3px solid rgba(255, 255, 255, .2);
+    backdrop-filter: blur(20px);
+    box-shadow: 0 0 20px rgba(0, 0, 0, .2);
+    background: transparent;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: transform 0.5s ease-in-out;
+}
+
+.container-clinico button:hover {
+    transform: scale(1.05);
+}
+
+.container-clinico button:hover i {
+    transform: rotate(360deg);
+}
+
+.container-clinico i {
+    color: #e0e0e0;
+    font-size: 80px;
+    transition: transform 0.5s ease-in-out;
+}
+
+.container-clinico p {
+    margin-top: 10px;
+    color: #e0e0e0;
+    font-size: 24px;
+}
+
+.notification-dot {
+    width: 50px;
+    height: 50px;
+    background-color: red;
+    border-radius: 50%;
+    position: absolute;
+    top: -15px;
+    right: -15px;
+    border: 2px solid white; /* Per dare un piccolo bordo bianco */
+}
+
+.notification-dot i{
+    font-size: 34px;
+    margin-top: 5px;
+    transition: none;
+}
+
+

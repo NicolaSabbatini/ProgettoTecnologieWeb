@@ -1,0 +1,187 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+body {
+    background-color: #1c2230;
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: 100%;
+    font-family: 'Montserrat';
+}
+
+.container {
+    width: 100%;
+}
+
+header{
+    padding-bottom: 20px;
+}
+
+.top {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+}
+
+.top ul {
+    color: #fff;
+    display: flex;
+    width: 100%;
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.top li {
+    flex: 1; 
+    text-align: center;
+    white-space: nowrap;
+}
+
+.top li:first-child {
+    text-align: left; 
+}
+
+.top li:last-child {
+    text-align: right; 
+}
+
+.top li:nth-child(2) {
+    flex: 2; 
+}
+
+.top img {
+    width: 30%;
+    max-width: 100%; 
+    height: auto; 
+}
+
+.top span {
+    background-color: #1c2230;
+    padding: 8px;
+    border-radius: 20px; 
+    border: 2px solid; 
+    border-color: rgb(210, 210, 210);
+    background-image: linear-gradient(to right, #00a1fe5b, #00f396bc);
+    margin-right: 20px;
+}
+
+.top a{
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.navbar ul{
+    display: flex;
+    list-style-type: none;
+    justify-content: center;
+    margin: 0;
+    padding: 0;
+    gap: 60px;
+    margin-top: 20px;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: white;
+    text-transform: capitalize;
+    padding: 0 10px;
+    margin: 0 30px;
+    position: relative;
+}
+
+.navbar a:hover {
+    color: #fff;
+}
+
+.navbar a::before {
+    content: '';
+    position: absolute;
+    bottom: -10px;
+    left: 0;
+    width: 0%;
+    height: 3px;
+    background: linear-gradient(to right, #00a0fe, #00f397);
+    transition: width 0.5s;
+}
+
+.navbar a:hover::before {
+    width: 100%;
+}
+
+.contenuto{
+    background: linear-gradient(to bottom, #1c2230, #336e8a);
+    padding: 40px;
+}
+
+.senza-copyright{
+    background-color: #45809c;
+    color: #fff;
+    display: flex;
+    padding: 60px;
+    justify-content:space-around;
+}
+
+.about-us{
+    max-width: 300px;
+    margin: 0;
+    padding: 0;
+}
+
+.about-us ul{
+    list-style: none;
+    display: flex;
+    margin-left: 0;
+    padding-left: 0;
+    gap: 20px;
+}
+
+.about-us span{
+    font-weight: 800;
+}
+
+.about-us img{
+    width: 30px;
+}
+
+.orari ul{
+    list-style: none;
+    margin-left: 0;
+    padding-left: 0;
+}
+
+.orari li{
+    display: flex;
+    justify-content: space-between;
+}
+
+.orari{
+    font-weight: 100;
+}
+
+.orari span{
+    font-weight: 600;
+}
+
+.link-utili ul{
+    list-style: none;
+    margin-left: 0;
+    padding-left: 0;
+}
+
+.link-utili a{
+    color: #fff;
+    line-height: 1.5;
+}
+
+.copyright{
+    color: #fff;
+    text-align: center;
+    margin: 0 auto;
+    padding: 20px;
+    background: #6ba3bd;
+}

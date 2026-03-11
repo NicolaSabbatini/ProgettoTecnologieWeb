@@ -1,0 +1,136 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Montserrat';
+}
+
+.login form,
+.input-box input,
+.input-box select {
+    font-size: 16px;
+}
+
+.container-login {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+}
+
+.login {
+    background: transparent;
+    border: 2px solid rgba(255, 255, 255, .2);
+    backdrop-filter: blur(20px);
+    box-shadow: 0 0 20px rgba(0, 0, 0, .2);
+    color: #fff;
+    border-radius: 10px;
+    padding: 20px;
+    width: 800px; 
+}
+
+.login h1 {
+    text-align: center;
+    color: #fff;
+    padding: 30px;
+    padding-bottom: 50px;
+    font-size: 36px;
+}
+
+.errors{
+    color: rgb(255, 25, 25);
+    font-weight: 500;
+    padding: 4px;
+    position: absolute; 
+    top: 55px; 
+    left: 10px; 
+    width: 100%; 
+}
+
+.form-columns {
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+.column {
+    flex: 1;
+    padding: 10px;
+    position: relative; 
+}
+
+.input-box {
+    position: relative;
+    margin-bottom: 80px; 
+}
+
+.input-box label {
+    position: absolute;
+    top: -25px; 
+    left: 10px; 
+    font-size: 14px; 
+    color: #fff;
+}
+
+.input-box i {
+    position: absolute;
+    right: 10px;
+    top: calc(50% - 10px); 
+    color: #fff;
+    font-size: 20px;
+}
+
+.input-box input[type="date"]::-webkit-calendar-picker-indicator {
+    filter: invert(1);
+    font-size: 16px;
+}
+
+.input-box input::placeholder,
+.input-box select::placeholder {
+    color: #fff;
+}
+
+.input-box select option {
+    color: #000; 
+    background-color: #fff;
+}
+
+.input-box input,
+.input-box select {
+    width: 300px;
+    height: 50px;
+    padding: 10px;
+    border: 2px solid rgba(255, 255, 255, .2);
+    border-radius: 40px;
+    background-color: transparent;
+    color: #fff;
+    box-sizing: border-box; 
+}
+
+.login form {
+    width: 100%; 
+    display: flex;
+    flex-direction: column;
+    align-items: center; 
+}
+
+.login button {
+    width: 300px;
+    height: 45px;
+    background: #f7f7f7;
+    border: none;
+    outline: none;
+    border-radius: 40px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, .1);
+    cursor: pointer;
+    font-size: 16px;
+    color: #333;
+    font-weight: 600;
+    transition: .5s;
+}
+
+.login button:hover {
+    background: #336e8a;
+}

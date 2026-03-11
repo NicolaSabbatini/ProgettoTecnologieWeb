@@ -1,0 +1,241 @@
+.tit {
+    text-align: center;
+    font-size: 40px;
+    font-weight: bold;
+    color: white;
+}
+.con {
+    display: flex;
+    border-style:solid;
+    border-color: black;
+    border-radius: 40px;
+    overflow: hidden;
+    border-width: 4px;
+    font-size: 18px;
+    
+}
+
+.sidebar {
+    position: relative;
+    float: left;
+      
+    background-color: #1c2230;
+    width: 20%;
+    padding: 60px 0 0 20px; 
+    color: white;
+     
+    
+}
+
+.sidebar ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.sidebar li {
+    margin: 0;
+    padding: 0;
+}
+
+.sidebar button {
+    /*
+    border-radius: 40px;
+    cursor: pointer;
+    height: 30px;
+    color: black;
+    font-size:16px;
+    font-weight: bold; */
+    
+    background-color: #1c2230;
+    padding: 8px;
+    border-radius: 20px; 
+    border: 2px solid; 
+    border-color: rgb(210, 210, 210);
+    background-image: linear-gradient(to right, #1c2230, #336e8a);
+    cursor: pointer;
+    font-size:15px;
+    color: white;
+    font-weight: bold;
+}
+
+.sidebar button:hover {
+    transform: scale(1.10);
+}
+
+.content {
+    background-color: #AFEEEE;
+    overflow: hidden;
+    padding: 60px 0 0; 
+    width: 80%;
+    border-left-style: solid;
+    border-left-color: black;
+    color: black;
+    position: relative;
+}
+
+.epi_dis {
+    float: top;
+    border-bottom-style: solid;
+    border-color: black;
+    height: 60%;
+    min-height: 350px;
+    overflow: hidden;
+
+    
+}
+.epi_dis h2 {
+    
+    margin-left: 20px;
+}
+
+.epi_dis h4 {
+    
+    margin-left: 20px;
+}
+.disturbi-table {
+    margin-top: 30px;
+    
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+    border-radius: 10px;
+    overflow: hidden;
+    margin-bottom: 0; 
+}
+
+.disturbi-table th,
+.disturbi-table td {
+    border: 1px solid #ddd;
+    padding: 8px;
+    width: 200px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.disturbi-table th {
+    background-color: #1c2230;
+    color: white;
+    text-align: left;
+}
+
+.disturbi-table th:first-child {
+    border-top-left-radius: 10px;
+}
+
+.disturbi-table th:last-child {
+    border-top-right-radius: 10px;
+}
+
+.disturbi-table tr:last-child td:first-child {
+    border-bottom-left-radius: 10px;
+}
+
+.disturbi-table tr:last-child td:last-child {
+    border-bottom-right-radius: 10px;
+}
+
+.elemento {
+    background-color: #336e8a;
+    transition: background-color 0.3s ease;
+    color: white;
+}
+
+
+.disturbi {
+    display: flex;
+}
+.intestazione {
+    float: left;
+}
+
+.filtro {
+    border-style:outset;
+    border-width: 8px;
+    border-color: #336e8a;  
+    border-radius: 40px;
+    position: absolute;
+    top: 10px;
+    right: 15px;
+    display: flex;
+    
+    flex-direction: column;  
+}
+
+
+.element {
+    margin: 10px;
+}
+
+.element button {
+    
+    border-radius: 40px;
+    cursor: pointer;
+    margin-left: 10px;
+    transform: scale(1.10);
+}
+
+.element button:hover {
+    transform: scale(1.25);
+}
+
+
+.elenco {
+    float: right;
+    margin-left: 10px;
+}
+.terapia {
+    background-color: #336e8a;
+    float: bottom;
+    position: relative;
+    height: 40%;
+    min-height: 350px;
+    overflow: hidden;
+    color: white;
+
+    
+}
+
+.terapia-container {
+    margin: 15px;
+   
+}
+.desc_terapia {
+    float: top;
+    margin-left: 30px;
+}
+
+.bottoni_terapia {
+    position: absolute;
+    bottom: 90px; /* Regola questo valore in base alle tue esigenze */
+    right: 20px; /* Regola questo valore in base alle tue esigenze */
+}
+.bottone {
+    float: right;
+    
+}
+.bottone button {
+    /*
+    border-radius: 40px;
+    cursor: pointer;
+    height: 30px;
+    color: black;
+    font-size:15px;
+    */
+    
+    background-color: #1c2230;
+    padding: 8px;
+    border-radius: 20px; 
+    border: 2px solid; 
+    border-color: rgb(210, 210, 210);
+    background-image: linear-gradient(to right, #1c2230, #336e8a);
+    cursor: pointer;
+    font-size:15px;
+    color: white;
+    font-weight: bold; 
+}
+
+
+.bottone button:hover {
+    transform: scale(1.10);
+}

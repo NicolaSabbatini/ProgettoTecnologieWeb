@@ -1,0 +1,14 @@
+.grid-container {
+    color: #fff;
+    display: grid;
+    grid-template-columns: auto auto auto;
+    gap: 50px;
+    padding: 80px;
+    justify-content: center;
+  }
+
+  .container-faq {
+    max-width: 800px;
+    word-wrap: break-word;
+    width: 400px;
+}

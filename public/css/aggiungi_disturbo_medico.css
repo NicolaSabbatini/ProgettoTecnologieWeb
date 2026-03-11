@@ -1,0 +1,56 @@
+.container-aggiungi-disturbo {
+    background: transparent;
+    border: 2px solid rgba(255, 255, 255, .2);
+    backdrop-filter: blur(20px);
+    box-shadow: 0 0 20px rgba(0, 0, 0, .2);
+    border-radius: 10px;
+    width: 400px;
+    margin: 0 auto;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    color: #fff;
+}
+
+.errors{
+    color: rgb(255, 25, 25);
+    font-weight: 500;
+    padding: 4px;
+    margin-left: 15px;
+}
+
+.container-aggiungi-disturbo{
+    text-align:center;
+}
+
+.container-aggiungi-disturbo form {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    align-items: center;
+}
+
+.container-aggiungi-disturbo label {
+    margin-bottom: 10px;
+}
+
+.container-aggiungi-disturbo button {
+    margin-top: 30px;
+    width: 200px;
+    height: 45px;
+    background: #f7f7f7;
+    border: none;
+    outline: none;
+    border-radius: 40px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, .1);
+    cursor: pointer;
+    font-size: 16px;
+    color: #333;
+    font-weight: 600;
+    transition: .5s;
+}
+
+.container-aggiungi-disturbo button:hover{
+    background: #336e8a;
+}

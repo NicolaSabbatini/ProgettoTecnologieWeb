@@ -1,0 +1,125 @@
+.container-disturbi {
+    align-items: flex-start;
+    min-height: auto;
+    padding-top: 20px;
+    padding-bottom: 20px; 
+}
+
+.container-lista {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.container-lista h1 {
+    text-align: center;
+    color: #fff;
+    margin-bottom: 20px; 
+}
+
+.disturbi-table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+    border-radius: 10px;
+    overflow: hidden;
+    margin-bottom: 0; 
+}
+
+.disturbi-table th,
+.disturbi-table td {
+    border: 1px solid #ddd;
+    padding: 8px;
+    width: 200px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.disturbi-table th {
+    background-color: rgb(208, 208, 208); 
+    text-align: left;
+}
+
+.disturbi-table th:first-child {
+    border-top-left-radius: 10px;
+}
+
+.disturbi-table th:last-child {
+    border-top-right-radius: 10px;
+}
+
+.disturbi-table tr:last-child td:first-child {
+    border-bottom-left-radius: 10px;
+}
+
+.disturbi-table tr:last-child td:last-child {
+    border-bottom-right-radius: 10px;
+}
+
+.elemento {
+    background-color: #e2e2e2;
+    transition: background-color 0.3s ease;
+}
+
+.elemento:hover {
+    background-color: #d9d9d9;
+}
+
+.modifica,
+.elimina,
+.registra
+{
+    margin-right: 10px;
+    text-decoration: none;
+}
+
+.elemento button{
+    border: none;
+    border-radius: 20px;
+    height: 20px;
+    cursor: pointer;
+}
+
+.modifica-btn{
+    background-color: rgb(255, 225, 31);
+}
+
+.elimina-btn{
+    background-color: rgb(255, 54, 36);
+}
+
+.registra-btn{
+    background-color: #ffffff;
+}
+
+.aggiungi {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 40px; 
+}
+
+.aggiungi button{
+    padding: 10px 15px;
+    background-color: #fff;
+    color: #333;
+    border: 2px solid rgba(255, 255, 255, .2);
+    border-radius: 20px;
+    cursor: pointer;
+    transition: 0.5s;
+    font-size: 14px;
+    font-family: 'Montserrat';
+    font-weight: 600;
+}
+
+.aggiungi button:hover{
+    background: #5a90ab;
+}
+
+.titolo {
+    text-align: center;
+    font-size: 20px;
+    font-weight: bold;
+    
+}
+

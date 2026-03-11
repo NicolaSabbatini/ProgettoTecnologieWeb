@@ -1,0 +1,84 @@
+.container-registra-disturbo {
+    color: #e3e3e3;
+    padding: 40px;
+}
+
+.container-registra-disturbo h1 {
+    text-align: center;
+}
+
+.container-registra-disturbo form {
+    background: transparent;
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 20px;
+    border: 2px solid rgba(255, 255, 255, .2);
+    backdrop-filter: blur(20px);
+    box-shadow: 0 0 20px rgba(0, 0, 0, .2);
+    border-radius: 20px;
+}
+
+.errors{
+    color: rgb(255, 25, 25);
+    font-weight: 500;
+    padding: 4px;
+    margin-left: 15px;
+}
+
+.container-registra-disturbo label {
+    display: block;
+    margin-top: 40px;
+}
+
+.container-registra-disturbo input {
+    color: #e3e3e3;
+    width: 96%;
+    padding: 10px;
+    margin-top: 5px;
+    border: 2px solid rgba(255, 255, 255, .2);
+    border-radius: 20px;
+    background: transparent;
+}
+
+.container-registra-disturbo select {
+    color: #e3e3e3; /* Testo nero per le opzioni della lista a discesa */
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border: 2px solid rgba(255, 255, 255, .2);
+    border-radius: 20px;
+    background: transparent;
+}
+
+.container-registra-disturbo select:focus option {
+    color: #000; /* Il colore specificato quando un'opzione è selezionata */
+}
+
+.button-container {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.container-registra-disturbo button {
+    margin-top: 20px;
+    padding: 10px 15px;
+    background-color: #fff;
+    color: #333;
+    border: 2px solid rgba(255, 255, 255, .2);
+    border-radius: 20px;
+    cursor: pointer;
+    transition: 0.5s;
+    font-size: 14px;
+    font-family: 'Montserrat';
+    font-weight: 600;
+}
+
+/*cambio colore del calendario*/
+input[type="date"]::-webkit-inner-spin-button,
+input[type="date"]::-webkit-calendar-picker-indicator {
+    filter: invert(1);
+}
+
+.container-registra-disturbo button:hover {
+    background: #5a90ab;
+}

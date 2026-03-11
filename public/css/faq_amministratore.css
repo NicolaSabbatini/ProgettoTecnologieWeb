@@ -1,0 +1,44 @@
+.grid-container {
+    color: #fff;
+    display: grid;
+    grid-template-columns: auto auto auto;
+    gap: 50px;
+    padding: 80px;
+    justify-content: center;
+}
+
+.container-faq {
+    max-width: 800px;
+    word-wrap: break-word;
+    width: 400px;
+}
+
+.grid-container a{
+    color: #fff;
+    text-decoration: none;
+}
+
+.button-container{
+    padding-bottom: 80px;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+}
+
+.button-container button{
+    margin-top: 20px;
+    padding: 10px 15px;
+    background-color: #fff;
+    color: #333;
+    border: 2px solid rgba(255, 255, 255, .2);
+    border-radius: 20px;
+    cursor: pointer;
+    transition: 0.5s;
+    font-size: 14px;
+    font-family: 'Montserrat';
+    font-weight: 600;
+}
+
+.button-container button:hover{
+    background: #5a90ab;
+}
